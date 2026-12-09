@@ -24,6 +24,8 @@ For each problem, keep a Markdown explanation and source file together. Start wi
 
 - [2243: Calculate Digit Sum of a String](2243-calculate-digit-sum-of-a-string.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-2243.html).
 
+- [2301: Match Substring After Replacement](2301-match-substring-after-replacement.md) — Python and C, window scan and bitsets; [website write-up](../../online-judge/leetcode/problem-2301.html).
+
 - [2567: Minimum Score by Changing Two Elements](2567-minimum-score-by-changing-two-elements.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-2567.html).
 
 - [2747: Count Zero Request Servers](2747-count-zero-request-servers.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-2747.html).
