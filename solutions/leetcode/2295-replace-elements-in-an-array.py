@@ -1,7 +1,5 @@
 class Solution:
-    def arrayChange(
-        self, nums: list[int], operations: list[list[int]]
-    ) -> list[int]:
+    def arrayChange(self, nums: list[int], operations: list[list[int]]) -> list[int]:
         pos = {num: idx for idx, num in enumerate(nums)}
 
         for old, new in operations:
