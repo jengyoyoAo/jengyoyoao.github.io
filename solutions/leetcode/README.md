@@ -45,3 +45,5 @@ For each problem, keep a Markdown explanation and source file together. Start wi
 - [3789: Minimum Cost to Acquire Required Items](3789-minimum-cost-to-acquire-required-items.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-3789.html).
 
 - [3884: First Matching Character From Both Ends](3884-first-matching-character-from-both-ends.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-3884.html).
+
+- [3983: Subsequence After One Replacement](3983-subsequence-after-one-replacement.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-3983.html).
