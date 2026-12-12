@@ -42,6 +42,8 @@ For each problem, keep a Markdown explanation and source file together. Start wi
 
 - [3693: Climbing Stairs II](3693-climbing-stairs-ii.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-3693.html).
 
+- [3732: Maximum Product of Three Elements After One Replacement](3732-maximum-product-of-three-elements-after-one-replacement.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-3732.html).
+
 - [3789: Minimum Cost to Acquire Required Items](3789-minimum-cost-to-acquire-required-items.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-3789.html).
 
 - [3884: First Matching Character From Both Ends](3884-first-matching-character-from-both-ends.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-3884.html).
