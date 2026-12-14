@@ -59,7 +59,7 @@ New content defaults to `draft: true` and will not appear on the generated site,
 
 Every file under `notes/**/*.md`, including drafts and section pages, must provide these fields:
 
-- `layout`: `note.njk`, `mathematics-section.njk`, `geometry-section.njk`, or `vocabulary.njk`.
+- `layout`: `note.njk`, `mathematics-section.njk`, or `vocabulary.njk`.
 - `tags`: exactly one content tag: `note`, `math-section`, or `vocabulary-section`.
 - `title` and `summary`: non-empty strings.
 - `topic`: the `name` of a category in `_data/noteTopics.json`.

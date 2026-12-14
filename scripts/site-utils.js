@@ -3,7 +3,7 @@ const path = require('node:path');
 const katex = require('katex');
 const matter = require('gray-matter');
 const platforms = new Set(['project-euler','leetcode','cses','zerojudge']);
-const noteLayouts = new Set(['note.njk','mathematics-section.njk','geometry-section.njk','vocabulary.njk']);
+const noteLayouts = new Set(['note.njk','mathematics-section.njk','vocabulary.njk']);
 const noteTags = new Set(['note','math-section','vocabulary-section']);
 const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function sourceFile(file) {
