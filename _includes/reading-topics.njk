@@ -1,0 +1,9 @@
+{% for topic in topics %}
+<details class="reading-topic" id="{{ topic.slug }}"{% if loop.first %} open{% endif %}>
+<summary><span>{{ topic.title }}<span class="reading-topic-zh" lang="zh-Hant">{{ topic.titleZh }}</span></span><span class="reading-topic-count">{{ topic.entries.length }} entries</span></summary>
+{% if topic.description %}<p>{{ topic.description }}<span class="reading-translation" lang="zh-Hant">{{ topic.descriptionZh }}</span></p>{% endif %}
+<div class="reading-table-wrap" role="region" aria-label="{{ topic.title }} vocabulary" tabindex="0"><table class="reading-table reading-vocabulary"><caption>{{ topic.title }}</caption><thead><tr><th scope="col">Word or phrase</th><th scope="col">Meaning in context</th><th scope="col">Useful combinations</th></tr></thead><tbody>
+{% for entry in topic.entries %}<tr><th scope="row">{{ entry.term }}<span class="reading-pos">{{ entry.pos }}{% if entry.q %} · Q{{ entry.q }}{% endif %}</span></th><td><span class="reading-gloss" lang="zh-Hant">{{ entry.meaningZh }}</span><span class="reading-english-meaning">{{ entry.meaning }}</span></td><td>{{ entry.pattern }}</td></tr>{% endfor %}
+</tbody></table></div>
+</details>
+{% endfor %}

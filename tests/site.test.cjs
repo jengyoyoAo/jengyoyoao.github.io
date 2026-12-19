@@ -136,13 +136,21 @@ test('a newly scaffolded article updates sorting, count and code from only Markd
  } finally {fs.rmSync(temp,{recursive:true,force:true});}
 });
 
-test('TOEIC reading records preserve Test 1 totals and leave unrecorded tests empty',()=>{
+test('TOEIC reading records preserve Test 1 and 2 totals and leave unrecorded tests empty',()=>{
  const progress=require('../_data/readingProgress')();
  assert.equal(progress.tests.length,10);
- assert.equal(progress.completed,1);
+ assert.equal(progress.completed,2);
  assert.deepEqual([progress.first.correct,progress.first.incorrect,progress.first.total],[74,26,100]);
  assert.deepEqual(progress.first.sections.map(s=>s.correct),[23,10,4,18,19]);
- for(const test of progress.tests.slice(1)){
+ const second=progress.tests[1];
+ assert.deepEqual([second.correct,second.incorrect,second.total],[69,31,100]);
+ assert.deepEqual(second.sections.map(s=>s.correct),[20,13,6,11,19]);
+ assert.equal(second.date,'2026-12-18');
+ assert.equal(second.minutes,null);
+ const notes=doc('notes/toeic/reading/test-2/index.html');
+ assert.equal(notes.querySelectorAll('.reading-vocabulary tbody tr').length,106);
+ for(const a of notes.querySelectorAll('.vocabulary-jump-list a')) assert.ok(notes.querySelector(a.getAttribute('href')));
+ for(const test of progress.tests.slice(2)){
   assert.equal(test.recorded,false);
   assert.equal(test.date,null);
   assert.equal(test.minutes,null);
@@ -150,8 +158,8 @@ test('TOEIC reading records preserve Test 1 totals and leave unrecorded tests em
  }
  const log=doc('notes/toeic/reading/index.html');
  assert.equal(log.querySelectorAll('.reading-results tbody tr').length,10);
- assert.equal(log.querySelectorAll('.reading-result-recorded').length,1);
- for(const url of ['notes/toeic/reading/index.html','notes/toeic/reading/test-1/index.html','notes/toeic/vocabulary/a/index.html']){
+ assert.equal(log.querySelectorAll('.reading-result-recorded').length,2);
+ for(const url of ['notes/toeic/reading/index.html','notes/toeic/reading/test-1/index.html','notes/toeic/reading/test-2/index.html','notes/toeic/vocabulary/a/index.html']){
   const d=doc(url),active=d.querySelectorAll('.notebook-sidebar [aria-current="page"]');
   assert.equal(active.length,1,url);
   assert.equal(active[0].getAttribute('href'),'/'+url.replace('index.html',''),url);

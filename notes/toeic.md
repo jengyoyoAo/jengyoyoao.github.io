@@ -5,7 +5,7 @@ title: TOEIC
 summary: "Vocabulary, collocations, and a reading-practice notebook with results and review notes."
 topic: English
 date: 2026-11-11
-updated: 2026-11-16
+updated: 2026-12-19
 draft: false
 vocabularyOverview: true
 permalink: notes/toeic/index.html
@@ -23,7 +23,7 @@ These notes are organized by initial letter to keep each page manageable.
 
 ## Reading Practice
 
-<a class="notebook-section-card" href="/notes/toeic/reading/"><span class="eyebrow-small">10 practice tests · 1 result recorded</span><strong>Reading practice log</strong><span>Test 1: 74/100. Results, review priorities, and vocabulary organized by context.</span><span class="text-link">Open practice notebook →</span></a>
+<a class="notebook-section-card" href="/notes/toeic/reading/"><span class="eyebrow-small">10 practice tests · 2 results recorded</span><strong>Reading practice log</strong><span>Test 1 · 74/100. Test 2 · 69/100. Results, review priorities, and vocabulary organized by context.</span><span class="text-link">Open practice notebook →</span></a>
 
 ## References
 

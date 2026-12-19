@@ -1,0 +1,100 @@
+---
+layout: vocabulary.njk
+tags: [reading-section]
+title: "Test 2 · Review Notes"
+summary: "English and Traditional Chinese vocabulary, sentence patterns, and usage checks for Reading Test 2."
+topic: English
+date: 2026-12-19
+updated: 2026-12-19
+readingTestTwo: true
+permalink: notes/toeic/reading/test-2/index.html
+---
+{% set result = readingProgress.tests[1] %}
+{% set topics = toeicTest2Topics %}
+<div class="reading-review-intro">
+  <span class="reading-result-pill">{{ result.correct }} / {{ result.total }} · {{ result.incorrect }} mistakes</span>
+  <p>Part 5 and the Part 7 sets with three or four questions accounted for <strong>20 of 31 mistakes</strong>. Start with the verb patterns below, then use the question numbers to find each expression in its passage. The numbers mark vocabulary I noted during review and do not indicate which answers I missed.</p>
+</div>
+<nav class="vocabulary-jump-list" aria-label="Review topics">
+  <a href="#usage-checks">Usage checks</a><a href="#sentence-patterns">Sentence patterns</a>
+  {% for topic in topics %}<a href="#{{ topic.slug }}">{{ topic.title }} · {{ topic.titleZh }}</a>{% endfor %}
+  <a href="#meaning-in-context">One word, different contexts</a><a href="#next-review">Quick review</a><a href="#review-reference">Reference</a>
+</nav>
+
+{% macro example(en, zh) %}
+<p class="reading-example">{{ en }}<span class="reading-translation" lang="zh-Hant">{{ zh }}</span></p>
+{% endmacro %}
+<section aria-labelledby="usage-checks">
+<h2 id="usage-checks">Usage checks · 用法辨析</h2>
+<div class="reading-checks">
+<article><h3>entitle · be entitled to</h3>
+<p><strong>Entitle</strong> takes an object. When the person comes first, use <strong>be entitled to</strong> with the final <em>-d</em>.</p>
+<p class="reading-translation" lang="zh-Hant">主動句用 entitle 人 to 福利。以享有權利的人當主詞時，用 be entitled to。</p>
+{{ example("This pass entitles you to a discount. You’re entitled to 10% off.", "這張通行證讓你享有折扣。你可以打九折。") }}</article>
+<article><h3>reader · readership</h3>
+<p>Count individual <strong>readers</strong>. Use <strong>readership</strong> for the whole audience or its size.</p>
+<p class="reading-translation" lang="zh-Hant">reader 指個別讀者。readership 指整體讀者群，也可以表示讀者人數。</p>
+{{ example("The magazine has a readership of 50,000. One reader wrote to the editor.", "這本雜誌有五萬名讀者。其中一位讀者寫信給編輯。") }}</article>
+<article><h3>balance · settle an account</h3>
+<p><strong>Balance</strong> means checking that the figures agree. <strong>Settle</strong> means paying what is owed.</p>
+<p class="reading-translation" lang="zh-Hant">balance an account 是核對帳目，settle an account 才是結清欠款。</p>
+{{ example("The clerk balanced the accounts after the last guest settled her bill.", "最後一位房客付清帳款後，櫃檯人員核對了帳目。") }}</article>
+<article><h3>complimentary · complementary</h3>
+<p>A <strong>complimentary</strong> item is free. <strong>Complementary</strong> things work well together.</p>
+<p class="reading-translation" lang="zh-Hant">住宿或活動文案中，complimentary 常指免費招待。complementary 指互補的。</p>
+{{ example("The chef offered complimentary samples of two cheeses with complementary flavors.", "主廚免費提供兩種風味互補的起司供人試吃。") }}</article>
+<article><h3>subsidy · rebate · reimbursement</h3>
+<p>A <strong>subsidy</strong> helps cover a cost. A <strong>rebate</strong> returns part of a payment. A <strong>reimbursement</strong> repays an expense someone covered.</p>
+<p class="reading-translation" lang="zh-Hant">subsidy 是補助金，rebate 是支付後退回的部分款項，reimbursement 是償還代墊的費用。</p>
+{{ example("The city subsidizes transit passes. My employer reimburses me for taxi fares.", "市政府補貼交通月票費用。公司會核銷我墊付的計程車資。") }}</article>
+<article><h3>take place · take part in</h3>
+<p>An event <strong>takes place</strong>. People <strong>take part in</strong> it. Use the active form for both.</p>
+<p class="reading-translation" lang="zh-Hant">活動「舉行」用 take place，人「參加」活動用 take part in。兩者都用主動語態。</p>
+{{ example("The ceremony took place on Friday. Nearly 200 residents took part in it.", "典禮於週五舉行，近兩百位居民參加。") }}</article>
+</div></section>
+
+{% macro pattern(form, use, zh, en, translation) %}
+<tr><th scope="row">{{ form }}</th><td>{{ use }}<span class="reading-translation" lang="zh-Hant">{{ zh }}</span></td><td>{{ en }}<span class="reading-translation" lang="zh-Hant">{{ translation }}</span></td></tr>
+{% endmacro %}
+<section aria-labelledby="sentence-patterns"><h2 id="sentence-patterns">Sentence patterns · 句型整理</h2>
+<div class="reading-table-wrap" role="region" aria-label="Sentence patterns" tabindex="0">
+<table class="reading-table"><caption>Test 2 · What follows the verb or preposition?</caption>
+<thead><tr><th scope="col">Pattern</th><th scope="col">Use</th><th scope="col">Example</th></tr></thead><tbody>
+{{ pattern("be entitled to + noun / verb", "A right or benefit", "有權享有某物或做某事。", "Members are entitled to bring a guest.", "會員可攜伴一人。") }}
+{{ pattern("provided that + clause", "A condition", "只要……，後接完整子句。", "You can cancel provided that you give us a day’s notice.", "只要提前一天通知我們，就可以取消。") }}
+{{ pattern("be resistant to + noun / -ing", "Resistance to a substance or change", "to 是介系詞，後接名詞或動名詞。", "Some readers are resistant to switching formats.", "有些讀者不願改用其他閱讀格式。") }}
+{{ pattern("be eager to + verb", "A strong desire", "迫切想做某事，to 後接原形動詞。", "We’re eager to try the new stylus.", "我們很想試用這支新觸控筆。") }}
+{{ pattern("anticipate + -ing", "An expected action", "預期做某事，用動名詞。", "We anticipate hiring ten more staff members.", "我們預計再聘十名員工。") }}
+{{ pattern("postpone + -ing / hold off on + -ing", "Delay an action", "postpone 直接接動名詞，hold off on 的 on 後接動名詞。", "Let’s hold off on printing until we finalize the dates.", "等日期敲定後再印吧。") }}
+{{ pattern("specialize in + noun / -ing", "An area of expertise", "專精於某領域或工作。", "The firm specializes in restoring monuments.", "這家公司專門修復紀念碑。") }}
+{{ pattern("place a limit on + noun", "An upper bound", "為某事設定上限。", "The venue places a limit on ticket sales.", "場地方限制售票數量。") }}
+{{ pattern("penalize someone for + -ing", "A reason for a penalty", "因某行為而處罰某人。", "The library penalizes borrowers for returning books late.", "圖書館會處罰逾期還書的借閱人。") }}
+{{ pattern("reimburse someone for + expense", "Repayment", "先寫收款人，再用 for 帶出費用。", "The firm reimbursed Jo for the round-trip fare.", "公司償還了 Jo 墊付的來回車資。") }}
+</tbody></table></div></section>
+
+<section aria-labelledby="context-vocabulary"><h2 id="context-vocabulary">Vocabulary by context · 主題字詞</h2>
+<p>Q numbers refer to the handwritten notes. A range such as Q191–195 points to the whole question set.</p>
+{% include "reading-topics.njk" %}
+</section>
+<section aria-labelledby="meaning-in-context"><h2 id="meaning-in-context">One word, different contexts · 一字多義</h2>
+<details class="reading-topic"><summary>regular · schedule or customer?</summary><div class="reading-topic-body">
+{{ example("We run regular promotions. Our regulars get an early invitation.", "我們定期舉辦促銷活動。常客會提前收到邀請。") }}
+</div></details>
+<details class="reading-topic"><summary>browser · shopper or software?</summary><div class="reading-topic-body">
+{{ example("The free samples attracted browsers to the stall. To order online, open the link in your browser.", "免費試吃吸引了閒逛的顧客靠近攤位。若要線上訂購，請用瀏覽器開啟連結。") }}
+</div></details>
+<details class="reading-topic"><summary>just around the corner · distance or time?</summary><div class="reading-topic-body">
+{{ example("The market is just around the corner. Its anniversary sale is just around the corner, too.", "市場就在轉角附近。市場的週年慶特賣也快到了。") }}
+</div></details>
+</section>
+<section class="reading-callout" aria-labelledby="next-review"><h2 id="next-review">Quick review · 自我測驗</h2>
+<ol><li>Members are ___ to a complimentary meal. (entitle / entitled)</li>
+<li>We anticipate ___ the new branch in June. (open / opening)</li>
+<li>The city will reimburse residents ___ installation costs. (for / to)</li>
+<li>The guest paid the full amount to ___ her account. (balance / settle)</li></ol>
+<details><summary>Answers &amp; reasons · 答案與解析</summary>
+<ol><li><strong>entitled</strong> — 會員享有權利，用 be entitled to。</li><li><strong>opening</strong> — anticipate 後接動名詞。</li><li><strong>for</strong> — reimburse 人 for 費用。</li><li><strong>settle</strong> — paid the full amount 表示付清款項。</li></ol></details>
+</section>
+<section class="reading-reference" aria-labelledby="review-reference"><h2 id="review-reference">Reference</h2>
+<p>Based on my seven pages of handwritten Test 2 notes for the <a href="/notes/toeic/reading/#reading-reference">Hackers Academia reading practice book</a>. The examples and quick review questions are original study exercises.</p>
+</section>

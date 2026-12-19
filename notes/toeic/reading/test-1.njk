@@ -43,15 +43,8 @@ permalink: notes/toeic/reading/test-1/index.html
 
 <section aria-labelledby="context-vocabulary"><h2 id="context-vocabulary">Vocabulary by context · 主題字詞</h2>
 <p>Open a topic to review meanings and useful combinations. Definitions and examples are rewritten; the topic groups replace the PDF’s question-by-question order.</p>
-{% for topic in toeicReadingTopics %}
-<details class="reading-topic" id="{{ topic.slug }}"{% if loop.first %} open{% endif %}>
-<summary><span>{{ topic.title }}<span class="reading-topic-zh" lang="zh-Hant">{{ topic.titleZh }}</span></span><span class="reading-topic-count">{{ topic.entries.length }} entries</span></summary>
-<p>{{ topic.description }}<span class="reading-translation" lang="zh-Hant">{{ topic.descriptionZh }}</span></p>
-<div class="reading-table-wrap" role="region" aria-label="{{ topic.title }} vocabulary" tabindex="0"><table class="reading-table reading-vocabulary"><caption>{{ topic.title }}</caption><thead><tr><th scope="col">Word or phrase</th><th scope="col">Meaning in context</th><th scope="col">Useful combinations</th></tr></thead><tbody>
-{% for entry in topic.entries %}<tr><th scope="row">{{ entry.term }}<span class="reading-pos">{{ entry.pos }}</span></th><td><span class="reading-gloss" lang="zh-Hant">{{ entry.meaningZh }}</span><span class="reading-english-meaning">{{ entry.meaning }}</span></td><td>{{ entry.pattern }}</td></tr>{% endfor %}
-</tbody></table></div>
-</details>
-{% endfor %}
+{% set topics = toeicReadingTopics %}
+{% include "reading-topics.njk" %}
 </section>
 
 <section aria-labelledby="meaning-in-context"><h2 id="meaning-in-context">One word, different contexts · 一字多義</h2>

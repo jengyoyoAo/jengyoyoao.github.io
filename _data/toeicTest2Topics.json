@@ -1,0 +1,906 @@
+[
+  {
+    "slug": "people",
+    "title": "People & workplaces",
+    "titleZh": "人物與職場",
+    "entries": [
+      {
+        "q": "103",
+        "term": "director",
+        "pos": "n.",
+        "meaningZh": "董事、主管",
+        "meaning": "A board member or the head of a department.",
+        "pattern": "board of directors, marketing director"
+      },
+      {
+        "q": "103",
+        "term": "executive",
+        "pos": "n.",
+        "meaningZh": "高階主管",
+        "meaning": "A senior manager with decision-making authority.",
+        "pattern": "a senior executive"
+      },
+      {
+        "q": "104",
+        "term": "proprietor",
+        "pos": "n.",
+        "meaningZh": "業主、店主",
+        "meaning": "The owner of a business.",
+        "pattern": "the proprietor of an inn"
+      },
+      {
+        "q": "104",
+        "term": "lease",
+        "pos": "n., v.",
+        "meaningZh": "租約、租用",
+        "meaning": "A rental agreement, or to rent under one.",
+        "pattern": "renew a lease, lease office space"
+      },
+      {
+        "q": "107",
+        "term": "regular",
+        "pos": "adj., n.",
+        "meaningZh": "定期的、常客",
+        "meaning": "Happening at intervals, or a frequent customer.",
+        "pattern": "regular inspections, a café regular"
+      },
+      {
+        "q": "158–160",
+        "term": "choreographer",
+        "pos": "n.",
+        "meaningZh": "編舞家",
+        "meaning": "Someone who creates dance sequences.",
+        "pattern": "work with a choreographer"
+      },
+      {
+        "q": "165–167",
+        "term": "acknowledge",
+        "pos": "v.",
+        "meaningZh": "確認收到、對…表示感謝",
+        "meaning": "Confirm receipt or recognize a contribution.",
+        "pattern": "acknowledge receipt, acknowledge the team’s help"
+      },
+      {
+        "q": "172–175",
+        "term": "finalize",
+        "pos": "v.",
+        "meaningZh": "敲定、定案",
+        "meaning": "Settle the last details.",
+        "pattern": "finalize an agreement"
+      },
+      {
+        "q": "172–175",
+        "term": "take some time off",
+        "pos": "v. phrase",
+        "meaningZh": "請假、休假",
+        "meaning": "Spend time away from work.",
+        "pattern": "take time off to travel"
+      },
+      {
+        "q": "181–185",
+        "term": "relocate",
+        "pos": "v.",
+        "meaningZh": "搬遷、調職",
+        "meaning": "Move to a new location.",
+        "pattern": "relocate to Taipei, relocate the office"
+      },
+      {
+        "q": "196–200",
+        "term": "surname",
+        "pos": "n.",
+        "meaningZh": "姓氏",
+        "meaning": "A family name.",
+        "pattern": "enter your surname"
+      },
+      {
+        "q": "196–200",
+        "term": "specialize in",
+        "pos": "v. phrase",
+        "meaningZh": "專精於、專營",
+        "meaning": "Focus on a particular field.",
+        "pattern": "specialize in restoring furniture"
+      }
+    ]
+  },
+  {
+    "slug": "decisions",
+    "title": "Decisions, rules & timing",
+    "titleZh": "決策、規定與時程",
+    "entries": [
+      {
+        "q": "101",
+        "term": "beyond",
+        "pos": "prep.",
+        "meaningZh": "超出、在…之外",
+        "meaning": "Past a limit or boundary.",
+        "pattern": "beyond our control, beyond the deadline"
+      },
+      {
+        "q": "105",
+        "term": "deliberate",
+        "pos": "adj.",
+        "meaningZh": "深思熟慮的、故意的",
+        "meaning": "Done after thought or on purpose.",
+        "pattern": "a deliberate choice"
+      },
+      {
+        "q": "110",
+        "term": "be entitled to",
+        "pos": "v. phrase",
+        "meaningZh": "有權享有",
+        "meaning": "Have a right to something.",
+        "pattern": "be entitled to a refund"
+      },
+      {
+        "q": "110",
+        "term": "provided that",
+        "pos": "conj.",
+        "meaningZh": "只要、條件是",
+        "meaning": "Introduces a condition.",
+        "pattern": "provided that space is available"
+      },
+      {
+        "q": "123",
+        "term": "place a limit on",
+        "pos": "v. phrase",
+        "meaningZh": "限制、設定上限",
+        "meaning": "Set a maximum.",
+        "pattern": "place a limit on spending"
+      },
+      {
+        "q": "124",
+        "term": "penalize",
+        "pos": "v.",
+        "meaningZh": "處罰",
+        "meaning": "Impose a penalty for breaking a rule.",
+        "pattern": "penalize a supplier for late delivery"
+      },
+      {
+        "q": "126",
+        "term": "anticipate",
+        "pos": "v.",
+        "meaningZh": "預期、預料",
+        "meaning": "Expect something to happen.",
+        "pattern": "anticipate a delay, anticipate receiving orders"
+      },
+      {
+        "q": "131–134",
+        "term": "rather",
+        "pos": "adv.",
+        "meaningZh": "相當、頗為",
+        "meaning": "To a fairly high degree.",
+        "pattern": "rather expensive"
+      },
+      {
+        "q": "135–138",
+        "term": "residual",
+        "pos": "adj.",
+        "meaningZh": "剩餘的、殘留的",
+        "meaning": "Remaining after most has gone.",
+        "pattern": "the residual value of a vehicle"
+      },
+      {
+        "q": "135–138",
+        "term": "mutual",
+        "pos": "adj.",
+        "meaningZh": "相互的、共同的",
+        "meaning": "Shared by two or more parties.",
+        "pattern": "by mutual agreement"
+      },
+      {
+        "q": "135–138",
+        "term": "acquisition",
+        "pos": "n.",
+        "meaningZh": "取得、收購、習得",
+        "meaning": "Gaining a skill or buying a business.",
+        "pattern": "language acquisition, the acquisition of a rival"
+      },
+      {
+        "q": "143–146",
+        "term": "make sure",
+        "pos": "v. phrase",
+        "meaningZh": "確認、務必",
+        "meaning": "Check or ensure something.",
+        "pattern": "make sure the form is signed"
+      },
+      {
+        "q": "149–150",
+        "term": "postpone",
+        "pos": "v.",
+        "meaningZh": "延後",
+        "meaning": "Move an event to a later time.",
+        "pattern": "postpone the meeting until Friday"
+      },
+      {
+        "q": "176–180",
+        "term": "hold off",
+        "pos": "phr. v.",
+        "meaningZh": "暫緩、先等等",
+        "meaning": "Wait before acting.",
+        "pattern": "hold off on signing the contract"
+      },
+      {
+        "q": "176–180",
+        "term": "look at",
+        "pos": "phr. v.",
+        "meaningZh": "查看、考慮",
+        "meaning": "Examine or consider.",
+        "pattern": "look at other options"
+      }
+    ]
+  },
+  {
+    "slug": "media",
+    "title": "Publishing & promotion",
+    "titleZh": "出版與宣傳",
+    "entries": [
+      {
+        "q": "108",
+        "term": "campaign",
+        "pos": "n.",
+        "meaningZh": "宣傳活動、競選活動",
+        "meaning": "A series of actions toward a goal.",
+        "pattern": "launch an advertising campaign"
+      },
+      {
+        "q": "108",
+        "term": "appeal to",
+        "pos": "v. phrase",
+        "meaningZh": "吸引、投…所好",
+        "meaning": "Interest or attract someone.",
+        "pattern": "appeal to younger readers"
+      },
+      {
+        "q": "122",
+        "term": "editor-in-chief",
+        "pos": "n.",
+        "meaningZh": "總編輯",
+        "meaning": "The person in charge of editorial decisions.",
+        "pattern": "appoint an editor-in-chief"
+      },
+      {
+        "q": "122",
+        "term": "reader",
+        "pos": "n.",
+        "meaningZh": "讀者",
+        "meaning": "An individual who reads a publication.",
+        "pattern": "a loyal reader"
+      },
+      {
+        "q": "122",
+        "term": "readership",
+        "pos": "n.",
+        "meaningZh": "讀者群、讀者人數",
+        "meaning": "A publication’s audience or its size.",
+        "pattern": "expand the magazine’s readership"
+      },
+      {
+        "q": "143–146",
+        "term": "countless",
+        "pos": "adj.",
+        "meaningZh": "無數的",
+        "meaning": "Too many to count.",
+        "pattern": "countless requests"
+      },
+      {
+        "q": "143–146",
+        "term": "prominent",
+        "pos": "adj.",
+        "meaningZh": "知名的、顯眼的",
+        "meaning": "Well known or easy to notice.",
+        "pattern": "a prominent author, a prominent position"
+      },
+      {
+        "q": "143–146",
+        "term": "testimonial",
+        "pos": "n.",
+        "meaningZh": "顧客推薦語、使用見證",
+        "meaning": "A statement recommending a product or service.",
+        "pattern": "publish customer testimonials"
+      },
+      {
+        "q": "153–155",
+        "term": "put out",
+        "pos": "phr. v.",
+        "meaningZh": "出版、發布",
+        "meaning": "Publish or release something.",
+        "pattern": "put out a monthly newsletter"
+      },
+      {
+        "q": "153–155",
+        "term": "switch over to",
+        "pos": "v. phrase",
+        "meaningZh": "改用、轉換至",
+        "meaning": "Change from one system or format to another.",
+        "pattern": "switch over to digital subscriptions"
+      },
+      {
+        "q": "153–155",
+        "term": "medium",
+        "pos": "n.",
+        "meaningZh": "媒介、傳播管道",
+        "meaning": "A channel for communication.",
+        "pattern": "an advertising medium, digital media"
+      },
+      {
+        "q": "153–155",
+        "term": "newsstand",
+        "pos": "n.",
+        "meaningZh": "報攤、書報攤",
+        "meaning": "A place selling newspapers and magazines.",
+        "pattern": "available at newsstands"
+      }
+    ]
+  },
+  {
+    "slug": "travel",
+    "title": "Travel, events & weather",
+    "titleZh": "旅遊、活動與天氣",
+    "entries": [
+      {
+        "q": "120",
+        "term": "make a reservation",
+        "pos": "v. phrase",
+        "meaningZh": "預訂、訂位",
+        "meaning": "Arrange for a room or seat in advance.",
+        "pattern": "make a reservation for two"
+      },
+      {
+        "q": "131–134",
+        "term": "ribbon-cutting",
+        "pos": "n.",
+        "meaningZh": "剪綵儀式",
+        "meaning": "A ceremony marking an opening.",
+        "pattern": "a ribbon-cutting ceremony"
+      },
+      {
+        "q": "131–134",
+        "term": "take place",
+        "pos": "v. phrase",
+        "meaningZh": "舉行、發生",
+        "meaning": "Happen or be held.",
+        "pattern": "take place in June"
+      },
+      {
+        "q": "131–134",
+        "term": "recreational",
+        "pos": "adj.",
+        "meaningZh": "休閒娛樂的",
+        "meaning": "Intended for leisure.",
+        "pattern": "recreational facilities"
+      },
+      {
+        "q": "135–138",
+        "term": "round-trip",
+        "pos": "adj.",
+        "meaningZh": "來回的",
+        "meaning": "Covering the outward and return journeys.",
+        "pattern": "a round-trip ticket"
+      },
+      {
+        "q": "139–142",
+        "term": "grand opening",
+        "pos": "n. phrase",
+        "meaningZh": "盛大開幕",
+        "meaning": "A celebration when a business opens.",
+        "pattern": "attend the grand opening"
+      },
+      {
+        "q": "139–142",
+        "term": "stop by",
+        "pos": "phr. v.",
+        "meaningZh": "順道拜訪",
+        "meaning": "Visit briefly.",
+        "pattern": "stop by the booth"
+      },
+      {
+        "q": "151–152",
+        "term": "lodge",
+        "pos": "n.",
+        "meaningZh": "山林旅館、小屋",
+        "meaning": "Accommodation often found in the countryside.",
+        "pattern": "stay at a ski lodge"
+      },
+      {
+        "q": "151–152",
+        "term": "meteorologist",
+        "pos": "n.",
+        "meaningZh": "氣象學家",
+        "meaning": "A scientist who studies weather.",
+        "pattern": "a local meteorologist"
+      },
+      {
+        "q": "151–152",
+        "term": "year-round",
+        "pos": "adv., adj.",
+        "meaningZh": "全年、整年開放的",
+        "meaning": "Throughout the year.",
+        "pattern": "open year-round, year-round access"
+      },
+      {
+        "q": "151–152",
+        "term": "engage in",
+        "pos": "v. phrase",
+        "meaningZh": "從事、參與",
+        "meaning": "Be involved in an activity.",
+        "pattern": "engage in outdoor activities"
+      },
+      {
+        "q": "156–157",
+        "term": "Antarctica",
+        "pos": "proper n.",
+        "meaningZh": "南極洲",
+        "meaning": "The continent surrounding the South Pole.",
+        "pattern": "an expedition to Antarctica"
+      },
+      {
+        "q": "156–157",
+        "term": "take part in",
+        "pos": "v. phrase",
+        "meaningZh": "參加",
+        "meaning": "Participate in an event.",
+        "pattern": "take part in a workshop"
+      },
+      {
+        "q": "158–160",
+        "term": "vicinity",
+        "pos": "n.",
+        "meaningZh": "附近、周邊地區",
+        "meaning": "The area near a place.",
+        "pattern": "in the vicinity of the station"
+      },
+      {
+        "q": "186–190",
+        "term": "just around the corner",
+        "pos": "idiom",
+        "meaningZh": "就在附近、即將到來",
+        "meaning": "Very near in distance or time.",
+        "pattern": "The festival is just around the corner."
+      },
+      {
+        "q": "191–195",
+        "term": "precipitation",
+        "pos": "n.",
+        "meaningZh": "降水、降水量",
+        "meaning": "Rain, snow, or other water falling from the sky.",
+        "pattern": "average annual precipitation"
+      }
+    ]
+  },
+  {
+    "slug": "products",
+    "title": "Products & design",
+    "titleZh": "產品與設計",
+    "entries": [
+      {
+        "q": "114",
+        "term": "conventional",
+        "pos": "adj.",
+        "meaningZh": "傳統的、慣用的",
+        "meaning": "Following the usual practice.",
+        "pattern": "conventional methods"
+      },
+      {
+        "q": "115",
+        "term": "resistant to",
+        "pos": "adj. phrase",
+        "meaningZh": "能抵抗…的、抗拒…的",
+        "meaning": "Able to withstand something or unwilling to accept it.",
+        "pattern": "resistant to water, resistant to change"
+      },
+      {
+        "q": "130",
+        "term": "fleece",
+        "pos": "n.",
+        "meaningZh": "刷毛布、羊毛",
+        "meaning": "A soft warm fabric or a sheep’s wool coat.",
+        "pattern": "a fleece jacket"
+      },
+      {
+        "q": "130",
+        "term": "harsh",
+        "pos": "adj.",
+        "meaningZh": "嚴酷的、惡劣的",
+        "meaning": "Severe or unpleasant.",
+        "pattern": "harsh weather conditions"
+      },
+      {
+        "q": "161–164",
+        "term": "sleek",
+        "pos": "adj.",
+        "meaningZh": "線條流暢的、俐落的",
+        "meaning": "Smooth and stylish in appearance.",
+        "pattern": "a sleek design"
+      },
+      {
+        "q": "161–164",
+        "term": "at one’s fingertips",
+        "pos": "idiom",
+        "meaningZh": "隨手可得、可立即使用",
+        "meaning": "Readily available for use.",
+        "pattern": "have information at your fingertips"
+      },
+      {
+        "q": "161–164",
+        "term": "stylus",
+        "pos": "n.",
+        "meaningZh": "觸控筆",
+        "meaning": "A pen-like tool for a touchscreen.",
+        "pattern": "draw with a stylus"
+      },
+      {
+        "q": "161–164",
+        "term": "limited edition",
+        "pos": "n. phrase",
+        "meaningZh": "限量版",
+        "meaning": "A version produced in a fixed quantity.",
+        "pattern": "a limited edition of 500 copies"
+      },
+      {
+        "q": "161–164",
+        "term": "stamp",
+        "pos": "v.",
+        "meaningZh": "蓋印、壓印",
+        "meaning": "Mark a surface with a design or text.",
+        "pattern": "stamp a logo on the cover"
+      },
+      {
+        "q": "161–164",
+        "term": "eager",
+        "pos": "adj.",
+        "meaningZh": "渴望的、迫切的",
+        "meaning": "Keen to do something.",
+        "pattern": "eager to try a new device"
+      },
+      {
+        "q": "176–180",
+        "term": "top-notch",
+        "pos": "adj.",
+        "meaningZh": "一流的",
+        "meaning": "Of excellent quality.",
+        "pattern": "top-notch service"
+      },
+      {
+        "q": "176–180",
+        "term": "contemporary",
+        "pos": "adj.",
+        "meaningZh": "當代的、現代的",
+        "meaning": "Belonging to the present period.",
+        "pattern": "contemporary furniture"
+      },
+      {
+        "q": "176–180",
+        "term": "state-of-the-art",
+        "pos": "adj.",
+        "meaningZh": "技術最先進的",
+        "meaning": "Using the most advanced technology available.",
+        "pattern": "state-of-the-art equipment"
+      },
+      {
+        "q": "196–200",
+        "term": "authentic",
+        "pos": "adj.",
+        "meaningZh": "道地的、真品的",
+        "meaning": "Genuine or true to its origins.",
+        "pattern": "authentic local crafts"
+      },
+      {
+        "q": "196–200",
+        "term": "one-of-a-kind",
+        "pos": "adj.",
+        "meaningZh": "獨一無二的",
+        "meaning": "Unique.",
+        "pattern": "a one-of-a-kind gift"
+      },
+      {
+        "q": "196–200",
+        "term": "dye",
+        "pos": "n., v.",
+        "meaningZh": "染料、染色",
+        "meaning": "A coloring substance, or to color material with it.",
+        "pattern": "natural dyes, dye fabric blue"
+      }
+    ]
+  },
+  {
+    "slug": "market",
+    "title": "Shopping, food & sales",
+    "titleZh": "購物、飲食與銷售",
+    "entries": [
+      {
+        "q": "130",
+        "term": "sales record",
+        "pos": "n. phrase",
+        "meaningZh": "銷售紀錄、銷售佳績",
+        "meaning": "A record of sales or a new high in sales.",
+        "pattern": "keep sales records, set a sales record"
+      },
+      {
+        "q": "147–148",
+        "term": "outlet",
+        "pos": "n.",
+        "meaningZh": "銷售據點、暢貨中心",
+        "meaning": "A place where goods are sold.",
+        "pattern": "a retail outlet, a factory outlet"
+      },
+      {
+        "q": "147–148",
+        "term": "branch",
+        "pos": "n.",
+        "meaningZh": "分店、分行",
+        "meaning": "A local office or store of a larger organization.",
+        "pattern": "open a new branch"
+      },
+      {
+        "q": "176–180",
+        "term": "voucher",
+        "pos": "n.",
+        "meaningZh": "兌換券、抵用券",
+        "meaning": "A document exchangeable for goods or services.",
+        "pattern": "redeem a meal voucher"
+      },
+      {
+        "q": "186–190",
+        "term": "culinary",
+        "pos": "adj.",
+        "meaningZh": "烹飪的、飲食的",
+        "meaning": "Related to cooking.",
+        "pattern": "a culinary school"
+      },
+      {
+        "q": "186–190",
+        "term": "browser",
+        "pos": "n.",
+        "meaningZh": "隨意逛逛的人、瀏覽器",
+        "meaning": "A casual shopper or a program for viewing websites.",
+        "pattern": "turn browsers into buyers"
+      },
+      {
+        "q": "186–190",
+        "term": "stall",
+        "pos": "n.",
+        "meaningZh": "攤位",
+        "meaning": "A small stand selling goods.",
+        "pattern": "a market stall"
+      },
+      {
+        "q": "186–190",
+        "term": "aisle",
+        "pos": "n.",
+        "meaningZh": "走道",
+        "meaning": "A passage between rows or shelves.",
+        "pattern": "walk down the aisle"
+      },
+      {
+        "q": "186–190",
+        "term": "specialty",
+        "pos": "n.",
+        "meaningZh": "特產、招牌菜",
+        "meaning": "A product or dish a place is known for.",
+        "pattern": "a regional specialty"
+      },
+      {
+        "q": "186–190",
+        "term": "complimentary",
+        "pos": "adj.",
+        "meaningZh": "免費提供的、贈送的",
+        "meaning": "Provided at no extra charge.",
+        "pattern": "complimentary samples"
+      },
+      {
+        "q": "196–200",
+        "term": "e-commerce",
+        "pos": "n.",
+        "meaningZh": "電子商務",
+        "meaning": "Buying and selling online.",
+        "pattern": "an e-commerce platform"
+      },
+      {
+        "q": "196–200",
+        "term": "bulk",
+        "pos": "n.",
+        "meaningZh": "大量、大宗",
+        "meaning": "Large quantities in the phrase in bulk.",
+        "pattern": "buy in bulk, a bulk order"
+      }
+    ]
+  },
+  {
+    "slug": "heritage",
+    "title": "Industry & historic sites",
+    "titleZh": "產業與歷史建築",
+    "entries": [
+      {
+        "q": "168–171",
+        "term": "restoration",
+        "pos": "n.",
+        "meaningZh": "修復、復原",
+        "meaning": "Work to return something to its former condition.",
+        "pattern": "the restoration of a theater"
+      },
+      {
+        "q": "168–171",
+        "term": "elaborate",
+        "pos": "adj.",
+        "meaningZh": "精心製作的、繁複的",
+        "meaning": "Made with great care and detail.",
+        "pattern": "elaborate carvings"
+      },
+      {
+        "q": "168–171",
+        "term": "memorial",
+        "pos": "adj., n.",
+        "meaningZh": "紀念的、紀念物",
+        "meaning": "Honoring a person or event, or a tribute to them.",
+        "pattern": "a memorial service, a war memorial"
+      },
+      {
+        "q": "168–171",
+        "term": "industrialist",
+        "pos": "n.",
+        "meaningZh": "實業家、工業家",
+        "meaning": "Someone who owns or runs a major industrial business.",
+        "pattern": "a leading industrialist"
+      },
+      {
+        "q": "168–171",
+        "term": "oversee",
+        "pos": "v.",
+        "meaningZh": "監督、管理",
+        "meaning": "Supervise work or a project.",
+        "pattern": "oversee repairs, oversaw construction"
+      },
+      {
+        "q": "168–171",
+        "term": "monument",
+        "pos": "n.",
+        "meaningZh": "紀念碑、紀念建築",
+        "meaning": "A structure honoring a person or event.",
+        "pattern": "erect a monument to the founder"
+      },
+      {
+        "q": "168–171",
+        "term": "plant",
+        "pos": "n.",
+        "meaningZh": "工廠、廠房",
+        "meaning": "A facility where goods are made or processed.",
+        "pattern": "a manufacturing plant"
+      },
+      {
+        "q": "168–171",
+        "term": "pioneer",
+        "pos": "v., n.",
+        "meaningZh": "開創、先驅",
+        "meaning": "Develop something first, or someone who does so.",
+        "pattern": "pioneer a technique, an industry pioneer"
+      }
+    ]
+  },
+  {
+    "slug": "finance",
+    "title": "Public programs & payments",
+    "titleZh": "公共計畫與款項",
+    "entries": [
+      {
+        "q": "131–134",
+        "term": "campaign promise",
+        "pos": "n. phrase",
+        "meaningZh": "競選承諾",
+        "meaning": "A pledge made during an election campaign.",
+        "pattern": "keep a campaign promise"
+      },
+      {
+        "q": "143–146",
+        "term": "tax form",
+        "pos": "n. phrase",
+        "meaningZh": "稅務表格",
+        "meaning": "A document for reporting tax information.",
+        "pattern": "fill out a tax form"
+      },
+      {
+        "q": "143–146",
+        "term": "balance an account",
+        "pos": "v. phrase",
+        "meaningZh": "核對帳目、使帳目平衡",
+        "meaning": "Check and reconcile the amounts in an account.",
+        "pattern": "balance the accounts each month"
+      },
+      {
+        "q": "181–185",
+        "term": "tax obligation",
+        "pos": "n. phrase",
+        "meaningZh": "納稅義務",
+        "meaning": "A duty to pay or report taxes.",
+        "pattern": "meet tax obligations"
+      },
+      {
+        "q": "191–195",
+        "term": "initiative",
+        "pos": "n.",
+        "meaningZh": "倡議、計畫",
+        "meaning": "A new effort to address a problem.",
+        "pattern": "launch a recycling initiative"
+      },
+      {
+        "q": "191–195",
+        "term": "subsidize",
+        "pos": "v.",
+        "meaningZh": "補助、補貼",
+        "meaning": "Help cover the cost of something.",
+        "pattern": "subsidize public transportation"
+      },
+      {
+        "q": "191–195",
+        "term": "subsidy",
+        "pos": "n.",
+        "meaningZh": "補助金、津貼",
+        "meaning": "Financial support that lowers a cost.",
+        "pattern": "apply for a government subsidy"
+      },
+      {
+        "q": "191–195",
+        "term": "rebate",
+        "pos": "n.",
+        "meaningZh": "部分退款、回饋金",
+        "meaning": "Money returned on a purchase or payment.",
+        "pattern": "claim a rebate on an appliance"
+      },
+      {
+        "q": "191–195",
+        "term": "property tax",
+        "pos": "n. phrase",
+        "meaningZh": "財產稅、不動產稅",
+        "meaning": "A tax on property.",
+        "pattern": "pay property tax"
+      },
+      {
+        "q": "191–195",
+        "term": "cut down on",
+        "pos": "v. phrase",
+        "meaningZh": "減少、削減",
+        "meaning": "Use or do less of something.",
+        "pattern": "cut down on water use"
+      },
+      {
+        "q": "191–195",
+        "term": "utility bill",
+        "pos": "n. phrase",
+        "meaningZh": "水電瓦斯等公用事業帳單",
+        "meaning": "A bill for services such as electricity or water.",
+        "pattern": "lower monthly utility bills"
+      },
+      {
+        "q": "191–195",
+        "term": "reimburse",
+        "pos": "v.",
+        "meaningZh": "償還、核銷費用",
+        "meaning": "Pay someone back for an expense.",
+        "pattern": "reimburse employees for travel expenses"
+      },
+      {
+        "q": "191–195",
+        "term": "municipal",
+        "pos": "adj.",
+        "meaningZh": "市政的、市政府的",
+        "meaning": "Relating to a town or city government.",
+        "pattern": "municipal services"
+      },
+      {
+        "q": "191–195",
+        "term": "budget committee",
+        "pos": "n. phrase",
+        "meaningZh": "預算委員會",
+        "meaning": "A group that reviews spending plans.",
+        "pattern": "submit a proposal to the budget committee"
+      },
+      {
+        "q": "191–195",
+        "term": "be affiliated with",
+        "pos": "v. phrase",
+        "meaningZh": "與…有隸屬或合作關係",
+        "meaning": "Have a formal connection with an organization.",
+        "pattern": "be affiliated with a university"
+      }
+    ]
+  }
+]
