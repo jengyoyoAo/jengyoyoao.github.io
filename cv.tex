@@ -1,0 +1,213 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=1.4cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\setlist[itemize]{
+    leftmargin=1.3em,
+    itemsep=0pt,
+    topsep=1pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+\titleformat{\section}
+    {\large\bfseries}{}{0pt}{}
+
+\titlespacing*{\section}{0pt}{5pt}{2pt}
+
+\newcommand{\entry}[2]{%
+    \textbf{#1}\hfill #2\par
+}
+
+\begin{document}
+
+% ---------- Header ----------
+
+\begin{minipage}[c]{0.82\textwidth}
+    {\LARGE\bfseries Cheng-Yu Cheng}\par
+    \vspace{2pt}
+    Mathematics Undergraduate
+    \textbar\ National Cheng Kung University\par
+
+    \href{mailto:jackyyoyo2@gmail.com}
+         {jackyyoyo2@gmail.com}\par
+
+    GitHub:
+    \href{https://github.com/jengyoyoAo}
+         {github.com/jengyoyoAo}
+    \quad
+    LinkedIn:
+    \href{https://www.linkedin.com/in/jengyoyo/}
+         {linkedin.com/in/jengyoyo}\par
+
+    Website:
+    \href{https://jengyoyoao.github.io/}
+         {jengyoyoAo.github.io}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.15\textwidth}
+    \centering
+    \includegraphics[
+        width=\linewidth,
+        height=2.6cm,
+        keepaspectratio
+    ]{images/avatar.jpg}
+\end{minipage}
+
+% ---------- Education ----------
+
+\section*{Education}
+
+\entry{National Cheng Kung University, Taiwan}
+      {2023--Present}
+
+Bachelor's student in Mathematics
+\quad $\vert$ \quad
+126 credits completed
+\quad $\vert$ \quad
+Departmental rank: 25/85 (Spring 2026)
+
+\textbf{Selected coursework:}
+Computing and Programming (100/100),
+Complex Variables (90/100),
+Program Design II (84/100).
+
+\textbf{Research interests:}
+Machine learning, computer vision, combinatorial
+optimization, and graph algorithms.
+
+% ---------- Research ----------
+
+\section*{Research Experience}
+
+\entry{\href{https://redmindresearch.org/}
+      {RedMind Research Foundation --- Research Contributor}}
+      {Dec. 2026--Present}
+
+\begin{itemize}
+    \item Review mathematical arguments in a manuscript
+    in preparation, checking theorem assumptions and
+    the logical correctness of proofs.
+\end{itemize}
+
+\entry{College of Science Undergraduate Research Grant}
+      {Aug.--Dec. 2024}
+
+\textit{QUBO Graph Partitioning with Image Processing Integration}
+\hfill National Cheng Kung University
+
+\begin{itemize}
+    \item Developed a Python workflow to extract adjacency
+    matrices from graph images and apply simulated
+    annealing to graph partitioning, demonstrated on
+    a 50-node graph.
+
+    \item Implemented a published Traveling Salesman
+    Problem optimization model and compared its results
+    with dynamic programming and exhaustive search.
+
+    \item Matched the reference minimum route cost in
+    a seven-city example and documented invalid and
+    suboptimal solutions to identify model limitations.
+\end{itemize}
+
+Code and materials:
+\href{https://github.com/jengyoyoAo/partition_research}
+     {github.com/jengyoyoAo/partition\_research}
+
+% ---------- Machine Learning ----------
+
+\section*{Machine Learning Project}
+
+\entry{Handwritten Digit Recognition with Convolutional Neural Networks}
+      {Independent Project}
+
+\begin{itemize}
+    \item Developed and trained a convolutional neural
+    network using PyTorch for handwritten digit recognition.
+
+    \item Implemented image preprocessing, model inference,
+    and an interactive Streamlit drawing interface.
+\end{itemize}
+
+% ---------- Community ----------
+
+\section*{Community Engagement}
+
+\entry{PyCon Taiwan --- Program Team Volunteer}{2026}
+
+\begin{itemize}
+    \item \textbf{\href{https://tw.pycon.org/2026/zh-hant/conference/young-inspires}
+    {Young Inspires Organizer:}}
+    Coordinated a stage for young participants to share
+    programming and open-source experiences.
+
+    \item \textbf{Keynote Speaker Liaison:}
+    Coordinated reception and program communication
+    for keynote speaker Gao Tian.
+\end{itemize}
+
+% ---------- Teaching ----------
+
+\section*{Teaching Experience}
+
+\entry{Teaching Assistant, National Cheng Kung University}
+      {2024--2025}
+
+\begin{itemize}
+    \item Python Programming Assisted by Generative AI
+    (Fall 2024, Fall 2025) and Introduction to Computing
+    and Programming Languages (Spring 2025).
+
+    \item Digital Tools for Historical Research (Fall 2024).
+\end{itemize}
+
+\textbf{Mathematics Tutor:}
+Tutored five students in junior, senior, and vocational
+high school mathematics.
+
+% ---------- Honors ----------
+
+\section*{Honors and Academic Activities}
+
+\begin{itemize}
+    \item \textbf{First Prize, University Division},
+    Biweekly Online Mathematics Problem Challenge,
+    National Sun Yat-sen University (Fall 2025).
+
+    \item Honorable Mention, Secondary-School Mathematics
+    Research Award Program (high school division).
+
+    \item Presented a mathematics project in English during
+    an international exchange with Shounkan High School,
+    Japan.
+\end{itemize}
+
+% ---------- Skills ----------
+
+\section*{Technical Skills and Additional Activities}
+
+\textbf{Programming and tools:}
+Python, PyTorch, Streamlit, Pillow,
+\texttt{dimod}, \texttt{neal}, PyQUBO.
+
+\textbf{Methods:}
+CNNs, image processing, QUBO modeling, graph
+partitioning, and simulated annealing.
+
+\textbf{Additional activities:}
+2024 Intercollegiate Mathematics Sports Tournament
+(organizer), National Folk Sports Competition
+(Distinction, Fall 2025), Class C folk sports coach.
+
+\end{document}

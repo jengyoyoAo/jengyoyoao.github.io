@@ -1,4 +1,4 @@
-# Cheng-You Cheng — Personal Website
+# Cheng-Yu Cheng — Personal Website
 
 My personal website, collecting my projects, learning notes, programming solutions, and experiences.
 
