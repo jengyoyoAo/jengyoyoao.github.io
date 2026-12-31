@@ -18,6 +18,8 @@ For each problem, keep a Markdown explanation and source file together. Start wi
 
 - [1524: Number of Sub-arrays With Odd Sum](1524-number-of-sub-arrays-with-odd-sum.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-1524.html).
 
+- [1791: Find Center of Star Graph](1791-find-center-of-star-graph.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-1791.html).
+
 - [1882: Process Tasks Using Servers](1882-process-tasks-using-servers.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-1882.html).
 
 - [2124: Check if All A's Appears Before All B's](2124-check-if-all-as-appears-before-all-bs.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-2124.html).
