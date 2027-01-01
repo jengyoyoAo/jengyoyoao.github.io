@@ -10,6 +10,7 @@ For each problem, keep a Markdown explanation and source file together. Start wi
 
 - [2: Add Two Numbers](0002-add-two-numbers.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-2.html).
 - [3: Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-3.html).
+- [278: First Bad Version](0278-first-bad-version.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-278.html).
 - [1201: Ugly Number III](1201-ugly-number-iii.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-1201.html).
 - [1267: Count Servers that Communicate](1267-count-servers-that-communicate.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-1267.html).
 - [1352: Product of the Last K Numbers](1352-product-of-the-last-k-numbers.md) — Python and C; [website write-up](../../online-judge/leetcode/problem-1352.html).
