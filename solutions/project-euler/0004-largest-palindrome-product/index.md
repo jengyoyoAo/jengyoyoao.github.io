@@ -10,8 +10,8 @@ summary: "Find the largest palindrome product of two three-digit numbers. Includ
 lead: "Find the largest palindrome made from the product of two three-digit numbers."
 topic: "Palindromes"
 permalink: "online-judge/project-euler/problem-4.html"
-solutions: [{"label":"Python","path":"solutions/project-euler/0004-largest-palindrome-product.py"},{"label":"C","path":"solutions/project-euler/0004-largest-palindrome-product.c"}]
-extraSolution1: [{"label":"Python · Prefix approach","path":"solutions/project-euler/0004-largest-palindrome-product-prefix.py"}]
+solutions: [{"label":"Python","path":"solutions/project-euler/0004-largest-palindrome-product/solution.py"},{"label":"C","path":"solutions/project-euler/0004-largest-palindrome-product/solution.c"}]
+extraSolution1: [{"label":"Python · Prefix approach","path":"solutions/project-euler/0004-largest-palindrome-product/prefix.py"}]
 ---
 
 ## Key idea

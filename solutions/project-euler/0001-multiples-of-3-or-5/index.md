@@ -10,7 +10,7 @@ summary: "Scan the numbers below 1,000 and sum those divisible by 3 or 5. Includ
 lead: "Find the sum of all natural numbers below 1,000 that are multiples of 3 or 5."
 topic: "Implementation"
 permalink: "online-judge/project-euler/problem-1.html"
-solutions: [{"label":"Python","path":"solutions/project-euler/0001-multiples-of-3-or-5.py"},{"label":"C","path":"solutions/project-euler/0001-multiples-of-3-or-5.c"}]
+solutions: [{"label":"Python","path":"solutions/project-euler/0001-multiples-of-3-or-5/solution.py"},{"label":"C","path":"solutions/project-euler/0001-multiples-of-3-or-5/solution.c"}]
 ---
 
 ## Key idea

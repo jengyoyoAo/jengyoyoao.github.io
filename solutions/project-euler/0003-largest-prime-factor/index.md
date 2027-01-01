@@ -10,7 +10,7 @@ summary: "Factor 600,851,475,143 by trial division and find its largest prime fa
 lead: "Find the largest prime factor of 600,851,475,143."
 topic: "Prime factorization"
 permalink: "online-judge/project-euler/problem-3.html"
-solutions: [{"label":"Python","path":"solutions/project-euler/0003-largest-prime-factor.py"},{"label":"C","path":"solutions/project-euler/0003-largest-prime-factor.c"}]
+solutions: [{"label":"Python","path":"solutions/project-euler/0003-largest-prime-factor/solution.py"},{"label":"C","path":"solutions/project-euler/0003-largest-prime-factor/solution.c"}]
 ---
 
 ## Key idea

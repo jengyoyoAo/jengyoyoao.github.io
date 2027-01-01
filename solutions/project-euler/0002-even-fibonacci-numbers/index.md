@@ -10,7 +10,7 @@ summary: "Generate Fibonacci terms below four million and sum the even-valued te
 lead: "Find the sum of the even-valued terms in the Fibonacci sequence whose values do not exceed four million."
 topic: "Fibonacci sequence"
 permalink: "online-judge/project-euler/problem-2.html"
-solutions: [{"label":"Python","path":"solutions/project-euler/0002-even-fibonacci-numbers.py"},{"label":"C","path":"solutions/project-euler/0002-even-fibonacci-numbers.c"}]
+solutions: [{"label":"Python","path":"solutions/project-euler/0002-even-fibonacci-numbers/solution.py"},{"label":"C","path":"solutions/project-euler/0002-even-fibonacci-numbers/solution.c"}]
 ---
 
 ## Key idea

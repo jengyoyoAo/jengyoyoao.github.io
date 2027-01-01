@@ -29,11 +29,15 @@ test('every pre-migration public URL still exists and profile and journal pages 
  assert.match(read('journal/senior-year-slow-down.html'),/language-toggle/);
  assert.match(read('index.html'),/Trying new things/);
 });
-test('flat LeetCode download URLs still serve the nested files', () => {
-  const root = path.join('_site', 'solutions', 'leetcode');
-  const problem = '1385-find-the-distance-value-between-two-arrays';
-  for (const [suffix, file] of [['.md', 'index.md'], ['.py', 'solution.py'], ['.c', 'solution.c'], ['-brute-force.py', 'brute-force.py']]) {
-    assert.deepEqual(fs.readFileSync(path.join(root, problem + suffix)), fs.readFileSync(path.join(root, problem, file)));
+test('flat download URLs still serve the nested files', () => {
+  for (const [platform, problem, alternate] of [
+    ['leetcode', '1385-find-the-distance-value-between-two-arrays', 'brute-force.py'],
+    ['project-euler', '0004-largest-palindrome-product', 'prefix.py'],
+  ]) {
+    const root = path.join('_site', 'solutions', platform);
+    for (const [suffix, file] of [['.md', 'index.md'], ['.py', 'solution.py'], ['.c', 'solution.c'], ['-' + alternate, alternate]]) {
+      assert.deepEqual(fs.readFileSync(path.join(root, problem + suffix)), fs.readFileSync(path.join(root, problem, file)));
+    }
   }
 });
 

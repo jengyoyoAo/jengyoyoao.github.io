@@ -13,7 +13,7 @@ if(!languages.length||new Set(languages).size!==languages.length||languages.some
 const slug=title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'solution';
 const stem=String(id).padStart(4,'0')+'-'+slug;
 const root = path.join('solutions', platform);
-const nested = platform === 'leetcode';
+const nested = platform === 'leetcode' || platform === 'project-euler';
 const dir = nested ? path.join(root, stem) : root;
 const md = path.join(dir, nested ? 'index.md' : stem + '.md');
 const existing = fs.readdirSync(root, {withFileTypes: true})

@@ -27,14 +27,14 @@ module.exports = function (config) {
   // Preserve direct links to downloadable source files and Markdown notes.
   const downloads = publishedFiles();
   for (const file of downloads) config.addPassthroughCopy(file);
-  // Keep flat download URLs for published LeetCode notes and implementations.
+  // Keep flat download URLs for platforms with per-problem folders.
   config.on('eleventy.after', ({dir}) => {
     for (const file of downloads) {
-      const match = /^solutions\/leetcode\/(\d+-[^/]+)\/([^/]+)\.(md|py|c)$/.exec(file);
+      const match = /^solutions\/(leetcode|project-euler)\/(\d+-[^/]+)\/([^/]+)\.(md|py|c)$/.exec(file);
       if (!match) continue;
-      const [, problem, name, extension] = match;
+      const [, platform, problem, name, extension] = match;
       const suffix = name === 'index' || name === 'solution' ? '' : '-' + name;
-      const legacy = path.join(dir.output, 'solutions/leetcode', problem + suffix + '.' + extension);
+      const legacy = path.join(dir.output, 'solutions', platform, problem + suffix + '.' + extension);
       fs.copyFileSync(file, legacy);
     }
   });
