@@ -55,7 +55,7 @@ module.exports = function (config) {
   config.addCollection('solutions', api => {
     const articles = api.getFilteredByTag('solution');
     validateArticles(articles);
-    publishedSolutions = articles.sort((a,b) => a.data.platform.localeCompare(b.data.platform) || a.data.problem_id-b.data.problem_id);
+    publishedSolutions = articles.sort((a,b) => a.data.platform.localeCompare(b.data.platform) || String(a.data.problem_id).localeCompare(String(b.data.problem_id), 'en', { numeric: true }));
     return publishedSolutions;
   });
   config.addFilter('notesByTopic', (items, topic) => (items || []).filter(item => item.data.topic === topic).sort((a,b) => a.data.title.localeCompare(b.data.title)));

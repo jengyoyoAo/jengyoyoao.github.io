@@ -20,7 +20,7 @@ function problemLink({ data, inputPath }, directory) {
 }
 
 module.exports = function updateIndexes(articles, output) {
-  for (const platform of ['leetcode', 'project-euler']) {
+  for (const platform of Object.keys(require('../_data/platforms.json'))) {
     const directory = path.join('solutions', platform);
     const file = path.join(directory, 'README.md');
     const original = fs.readFileSync(file, 'utf8');

@@ -2,7 +2,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 const katex = require('katex');
 const matter = require('gray-matter');
-const platforms = new Set(['project-euler','leetcode','cses','zerojudge']);
+const platforms = new Set(Object.keys(require('../_data/platforms.json')));
+function validProblemId(platform, id) {
+  if (platform === 'zerojudge' && typeof id === 'string') return /^[a-z][0-9]{3}$/.test(id);
+  return Number.isSafeInteger(id) && id > 0;
+}
 const noteLayouts = new Set(['note.njk','mathematics-section.njk','vocabulary.njk']);
 const noteTags = new Set(['note','math-section','vocabulary-section']);
 const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -48,7 +52,7 @@ function mathPlugin(md) {
 function validateArticles(items) {
  const seen = new Set();
  for(const {data:d,inputPath} of items){
-  if(!platforms.has(d.platform)||!Number.isInteger(d.problem_id)||d.problem_id<1||!d.title||!d.summary||!d.problem_url)throw new Error(`Missing or invalid article metadata: ${inputPath}`);
+  if(!platforms.has(d.platform)||!validProblemId(d.platform, d.problem_id)||!d.title||!d.summary||!d.problem_url)throw new Error(`Missing or invalid article metadata: ${inputPath}`);
   if(d.platform==='leetcode'&&!['easy','medium','hard'].includes(d.difficulty))throw new Error(`Invalid difficulty: ${inputPath}`);
   const key=d.platform+'/'+d.problem_id;if(seen.has(key))throw new Error(`Duplicate problem: ${key}`);seen.add(key);
   if(d.permalink!==`online-judge/${d.platform}/problem-${d.problem_id}.html`)throw new Error(`Unexpected article URL: ${inputPath}`);
@@ -94,4 +98,4 @@ function publishedFiles() {
  }
  return [...files];
 }
-module.exports={mathPlugin,escape,sourceFile,validateArticles,validateNotes,publishedFiles};
+module.exports={validProblemId,mathPlugin,escape,sourceFile,validateArticles,validateNotes,publishedFiles};

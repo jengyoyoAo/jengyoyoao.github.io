@@ -57,9 +57,9 @@ test('every code panel exactly matches its standalone source; tabs and rendered 
 });
 test('platform lists sort numerically and progress is generated without client JavaScript',()=>{
  for(const slug of ['project-euler','leetcode','cses','zerojudge']){
-  const ids=published.filter(d=>d.platform===slug).map(d=>d.problem_id).sort((a,b)=>a-b);
+  const ids=published.filter(d=>d.platform===slug).map(d=>String(d.problem_id)).sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
   const d=doc(`online-judge/${slug}/index.html`);
-  assert.deepEqual([...d.querySelectorAll('[data-problem-id]')].map(n=>Number(n.getAttribute('data-problem-id'))),ids);
+  assert.deepEqual([...d.querySelectorAll('[data-problem-id]')].map(n=>n.getAttribute('data-problem-id')),ids);
   assert.equal(d.querySelector('.oj-progress-center strong').textContent,String(ids.length));
   const catalog = require('../online-judge/progress-data.json').platforms[slug];
   assert.equal(d.querySelector('.oj-progress-center span').textContent, '/ ' + catalog.total.toLocaleString('en-US'));
@@ -118,28 +118,34 @@ test('a newly scaffolded article updates sorting, count and code from only Markd
   fs.cpSync('.',temp,{recursive:true,filter:src=>!['.git','node_modules','_site'].includes(path.basename(src))});
   fs.symlinkSync(path.resolve('node_modules'),path.join(temp,'node_modules'),'dir');
   const run=(args)=>execFileSync(process.execPath,args,{cwd:temp,stdio:'pipe'});
-  run(['scripts/new-solution.cjs','leetcode','42','Test Automation','--difficulty=hard']);
-  run(['scripts/new-solution.cjs','project-euler','42','Test Automation','--languages=c']);
+  const examples = [
+    ['leetcode', '42', 'python', 'Python'],
+    ['project-euler', '42', 'c', 'C'],
+    ['cses', '9999', 'python,c', 'Python and C'],
+    ['zerojudge', 'z999', 'python,c', 'Python and C'],
+  ];
   const readIndex = platform => fs.readFileSync(path.join(temp, 'solutions', platform, 'README.md'), 'utf8');
-  const note=path.join(temp,'solutions/leetcode/0042-test-automation/index.md');
-  let content=fs.readFileSync(note,'utf8');
-  run(['node_modules/@11ty/eleventy/cmd.cjs']);
-  assert.ok(!fs.existsSync(path.join(temp,'_site/online-judge/leetcode/problem-42.html')),'draft must not publish');
-  for (const platform of ['leetcode', 'project-euler']) {
-    assert.ok(!readIndex(platform).includes('0042-test-automation/'));
+  for (const [platform, id, languages] of examples) {
+    run(['scripts/new-solution.cjs', platform, id, 'Test Automation', '--languages=' + languages]);
+    assert.throws(() => run(['scripts/new-solution.cjs', platform, id, 'Duplicate']));
   }
-  const euler = path.join(temp, 'solutions/project-euler/0042-test-automation/index.md');
-  fs.writeFileSync(euler, fs.readFileSync(euler, 'utf8').replace('draft: true', 'draft: false'));
+  run(['node_modules/@11ty/eleventy/cmd.cjs']);
+  for (const [platform, id] of examples) {
+    const folder = id.padStart(4, '0') + '-test-automation';
+    assert.ok(!readIndex(platform).includes(folder + '/'));
+    assert.ok(!fs.existsSync(path.join(temp, '_site/online-judge', platform, 'problem-' + id + '.html')));
+    const note = path.join(temp, 'solutions', platform, folder, 'index.md');
+    fs.writeFileSync(note, fs.readFileSync(note, 'utf8').replace('draft: true', 'draft: false'));
+  }
   assert.ok(!fs.existsSync(path.join(temp,'_site/solutions/leetcode/0042-test-automation/index.md')),'draft Markdown must not publish');
   assert.ok(!fs.existsSync(path.join(temp,'_site/solutions/leetcode/0042-test-automation/solution.py')),'draft source must not publish');
-  fs.writeFileSync(note,content.replace('draft: true','draft: false'));
   const source=path.join(temp,'solutions/leetcode/0042-test-automation/solution.py');fs.writeFileSync(source,'print("first version")\n');
   run(['node_modules/@11ty/eleventy/cmd.cjs']);
   let d=parseHTML(fs.readFileSync(path.join(temp,'_site/online-judge/leetcode/index.html'),'utf8')).document;
-  for (const [platform, language] of [['leetcode', 'Python'], ['project-euler', 'C']]) {
+  for (const [platform, id, , language] of examples) {
     const index = readIndex(platform);
-    const expected = '(0042-test-automation/index.md) — ' + language +
-      '; [website write-up](https://jengyoyoao.github.io/online-judge/' + platform + '/problem-42.html)';
+    const expected = '(' + id.padStart(4, '0') + '-test-automation/index.md) — ' + language +
+      '; [website write-up](https://jengyoyoao.github.io/online-judge/' + platform + '/problem-' + id + '.html)';
     assert.ok(index.includes(expected));
     assert.equal(index, fs.readFileSync(path.join(temp, '_site/solutions', platform, 'README.md'), 'utf8'));
   }
@@ -157,8 +163,13 @@ test('a newly scaffolded article updates sorting, count and code from only Markd
   const notesIndex=fs.readFileSync(path.join(temp,'_site/notes/index.html'),'utf8');
   assert.match(notesIndex,/Test Learning Note/);
   assert.match(fs.readFileSync(path.join(temp,'_site/notes/test-learning-note/index.html'),'utf8'),/katex-display/);
-  fs.writeFileSync(note,content);
+  for (const [platform, id] of examples) {
+    const folder = id.padStart(4, '0') + '-test-automation';
+    const note = path.join(temp, 'solutions', platform, folder, 'index.md');
+    fs.writeFileSync(note, fs.readFileSync(note, 'utf8').replace('draft: false', 'draft: true'));
+  }
   run(['scripts/clean.cjs']);run(['node_modules/@11ty/eleventy/cmd.cjs']);
+  for (const [platform] of examples) assert.ok(!readIndex(platform).includes('-test-automation/'));
   assert.ok(!fs.existsSync(output),'unpublishing a draft must remove old output on a clean build');
  } finally {fs.rmSync(temp,{recursive:true,force:true});}
 });
