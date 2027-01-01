@@ -11,6 +11,7 @@ For each problem, keep a Markdown explanation and source file together. Start wi
 - [2: Add Two Numbers](0002-add-two-numbers/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-2.html).
 - [3: Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-3.html).
 - [278: First Bad Version](0278-first-bad-version/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-278.html).
+- [319: Bulb Switcher](0319-bulb-switcher/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-319.html).
 - [1201: Ugly Number III](1201-ugly-number-iii/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-1201.html).
 - [1267: Count Servers that Communicate](1267-count-servers-that-communicate/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-1267.html).
 - [1352: Product of the Last K Numbers](1352-product-of-the-last-k-numbers/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-1352.html).
@@ -21,8 +22,10 @@ For each problem, keep a Markdown explanation and source file together. Start wi
 
 - [1791: Find Center of Star Graph](1791-find-center-of-star-graph/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-1791.html).
 
+- [1844: Replace All Digits with Characters](1844-replace-all-digits-with-characters/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-1844.html).
 - [1882: Process Tasks Using Servers](1882-process-tasks-using-servers/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-1882.html).
 
+- [1961: Check If String Is a Prefix of Array](1961-check-if-string-is-a-prefix-of-array/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-1961.html).
 - [2124: Check if All A's Appears Before All B's](2124-check-if-all-as-appears-before-all-bs/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-2124.html).
 
 - [2243: Calculate Digit Sum of a String](2243-calculate-digit-sum-of-a-string/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-2243.html).
@@ -47,8 +50,11 @@ For each problem, keep a Markdown explanation and source file together. Start wi
 
 - [3732: Maximum Product of Three Elements After One Replacement](3732-maximum-product-of-three-elements-after-one-replacement/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-3732.html).
 
+- [3738: Longest Non-Decreasing Subarray After Replacing at Most One Element](3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-3738.html).
 - [3789: Minimum Cost to Acquire Required Items](3789-minimum-cost-to-acquire-required-items/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-3789.html).
 
+- [3842: Toggle Light Bulbs](3842-toggle-light-bulbs/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-3842.html).
 - [3884: First Matching Character From Both Ends](3884-first-matching-character-from-both-ends/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-3884.html).
 
+- [3894: Traffic Signal Color](3894-traffic-signal-color/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-3894.html).
 - [3983: Subsequence After One Replacement](3983-subsequence-after-one-replacement/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/leetcode/problem-3983.html).
