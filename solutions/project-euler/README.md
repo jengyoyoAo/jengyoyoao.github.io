@@ -39,6 +39,9 @@ For each problem, keep a Markdown explanation and source file together. Start wi
 - [Problem 35: Circular Primes](0035-circular-primes/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/project-euler/problem-35.html).
 - [Problem 36: Double-base Palindromes](0036-double-base-palindromes/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/project-euler/problem-36.html).
 - [Problem 37: Truncatable Primes](0037-truncatable-primes/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/project-euler/problem-37.html).
+- [Problem 39: Integer Right Triangles](0039-integer-right-triangles/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/project-euler/problem-39.html).
 - [Problem 40: Champernowne's Constant](0040-champernownes-constant/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/project-euler/problem-40.html).
+- [Problem 48: Self Powers](0048-self-powers/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/project-euler/problem-48.html).
+- [Problem 52: Permuted Multiples](0052-permuted-multiples/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/project-euler/problem-52.html).
 - [Problem 67: Maximum Path Sum II](0067-maximum-path-sum-ii/index.md) — Python and C; [website write-up](https://jengyoyoao.github.io/online-judge/project-euler/problem-67.html).
 <!-- problems:end -->
