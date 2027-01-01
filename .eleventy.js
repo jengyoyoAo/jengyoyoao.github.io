@@ -1,5 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
+const updateIndexes = require('./scripts/solution-indexes.cjs');
 const crypto = require('node:crypto');
 const MarkdownIt = require('markdown-it');
 const hljs = require('highlight.js');
@@ -26,9 +27,11 @@ module.exports = function (config) {
   config.addPassthroughCopy({'node_modules/highlight.js/styles/github-dark.css': 'assets/code.css'});
   // Preserve direct links to downloadable source files and Markdown notes.
   const downloads = publishedFiles();
+  let publishedSolutions;
   for (const file of downloads) config.addPassthroughCopy(file);
   // Keep flat download URLs for platforms with per-problem folders.
   config.on('eleventy.after', ({dir}) => {
+    if (publishedSolutions) updateIndexes(publishedSolutions, dir.output);
     for (const file of downloads) {
       const match = /^solutions\/(leetcode|project-euler)\/(\d+-[^/]+)\/([^/]+)\.(md|py|c)$/.exec(file);
       if (!match) continue;
@@ -48,7 +51,8 @@ module.exports = function (config) {
   config.addCollection('solutions', api => {
     const articles = api.getFilteredByTag('solution');
     validateArticles(articles);
-    return articles.sort((a,b) => a.data.platform.localeCompare(b.data.platform) || a.data.problem_id-b.data.problem_id);
+    publishedSolutions = articles.sort((a,b) => a.data.platform.localeCompare(b.data.platform) || a.data.problem_id-b.data.problem_id);
+    return publishedSolutions;
   });
   config.addFilter('notesByTopic', (items, topic) => (items || []).filter(item => item.data.topic === topic).sort((a,b) => a.data.title.localeCompare(b.data.title)));
   config.addFilter('platformSolutions', (items, platform) => items.filter(item => item.data.platform === platform));

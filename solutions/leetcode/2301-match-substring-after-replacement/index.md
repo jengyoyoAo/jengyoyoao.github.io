@@ -8,6 +8,7 @@ date: "2026-12-09"
 daily: "2026-12-09"
 difficulty: hard
 topic: String matching & bitsets
+readme_note: window scan and bitsets
 summary: Compare each possible window directly, then accelerate matching with Shift-And bitsets. Both approaches include Python and C implementations.
 lead: Determine whether a pattern can match a substring using directed character replacements, at most once per pattern position.
 problem_url: https://leetcode.com/problems/match-substring-after-replacement/

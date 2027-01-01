@@ -14,7 +14,9 @@ Edit the generated Markdown and code. Set `draft: false` when ready, then run `n
 
 Use LaTeX in explanations and keep executable code in the source files. The `{% solution solutions %}` shortcode reads those source files directly, so no second code copy is needed.
 
-See [the writing guide](../docs/WRITING.md) and [TEMPLATE.md](TEMPLATE.md). The platform README lists are reference links; the actual website lists are derived from article metadata.
+The build and development server refresh the LeetCode and Project Euler README lists from published articles. Keep manual text outside the problem list markers. Use `readme_note` in a problem's front matter for optional approach details. After a push to `master`, GitHub Actions commits any outstanding index updates once tests pass.
+
+See [the writing guide](../docs/WRITING.md) and [TEMPLATE.md](TEMPLATE.md).
 
 ## Platforms
 

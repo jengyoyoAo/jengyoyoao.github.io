@@ -118,16 +118,30 @@ test('a newly scaffolded article updates sorting, count and code from only Markd
   fs.symlinkSync(path.resolve('node_modules'),path.join(temp,'node_modules'),'dir');
   const run=(args)=>execFileSync(process.execPath,args,{cwd:temp,stdio:'pipe'});
   run(['scripts/new-solution.cjs','leetcode','42','Test Automation','--difficulty=hard']);
+  run(['scripts/new-solution.cjs','project-euler','42','Test Automation','--languages=c']);
+  const readIndex = platform => fs.readFileSync(path.join(temp, 'solutions', platform, 'README.md'), 'utf8');
   const note=path.join(temp,'solutions/leetcode/0042-test-automation/index.md');
   let content=fs.readFileSync(note,'utf8');
   run(['node_modules/@11ty/eleventy/cmd.cjs']);
   assert.ok(!fs.existsSync(path.join(temp,'_site/online-judge/leetcode/problem-42.html')),'draft must not publish');
+  for (const platform of ['leetcode', 'project-euler']) {
+    assert.ok(!readIndex(platform).includes('0042-test-automation/'));
+  }
+  const euler = path.join(temp, 'solutions/project-euler/0042-test-automation/index.md');
+  fs.writeFileSync(euler, fs.readFileSync(euler, 'utf8').replace('draft: true', 'draft: false'));
   assert.ok(!fs.existsSync(path.join(temp,'_site/solutions/leetcode/0042-test-automation/index.md')),'draft Markdown must not publish');
   assert.ok(!fs.existsSync(path.join(temp,'_site/solutions/leetcode/0042-test-automation/solution.py')),'draft source must not publish');
   fs.writeFileSync(note,content.replace('draft: true','draft: false'));
   const source=path.join(temp,'solutions/leetcode/0042-test-automation/solution.py');fs.writeFileSync(source,'print("first version")\n');
   run(['node_modules/@11ty/eleventy/cmd.cjs']);
   let d=parseHTML(fs.readFileSync(path.join(temp,'_site/online-judge/leetcode/index.html'),'utf8')).document;
+  for (const [platform, language] of [['leetcode', 'Python'], ['project-euler', 'C']]) {
+    const index = readIndex(platform);
+    const expected = '(0042-test-automation/index.md) — ' + language +
+      '; [website write-up](https://jengyoyoao.github.io/online-judge/' + platform + '/problem-42.html)';
+    assert.ok(index.includes(expected));
+    assert.equal(index, fs.readFileSync(path.join(temp, '_site/solutions', platform, 'README.md'), 'utf8'));
+  }
   assert.deepEqual([...d.querySelectorAll('[data-problem-id]')].map(n=>Number(n.getAttribute('data-problem-id'))),[...leetcodeIds,42].sort((a,b)=>a-b));
   assert.equal(d.querySelector('.oj-progress-center strong').textContent,String(leetcodeIds.length+1));
   const output=path.join(temp,'_site/online-judge/leetcode/problem-42.html');assert.match(fs.readFileSync(output,'utf8'),/first version/);
