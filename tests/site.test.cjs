@@ -60,8 +60,9 @@ test('platform lists sort numerically and progress is generated without client J
   const ids=published.filter(d=>d.platform===slug).map(d=>d.problem_id).sort((a,b)=>a-b);
   const d=doc(`online-judge/${slug}/index.html`);
   assert.deepEqual([...d.querySelectorAll('[data-problem-id]')].map(n=>Number(n.getAttribute('data-problem-id'))),ids);
-  if(slug==='zerojudge')assert.equal(d.querySelector('.oj-progress'),null);
-  else assert.equal(d.querySelector('.oj-progress-center strong').textContent,String(ids.length));
+  assert.equal(d.querySelector('.oj-progress-center strong').textContent,String(ids.length));
+  const catalog = require('../online-judge/progress-data.json').platforms[slug];
+  assert.equal(d.querySelector('.oj-progress-center span').textContent, '/ ' + catalog.total.toLocaleString('en-US'));
  }
  for(const id of leetcodeIds)assert.ok(doc(`online-judge/leetcode/problem-${id}.html`).querySelector('.difficulty-label'));
 });

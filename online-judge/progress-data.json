@@ -1,5 +1,11 @@
 {
   "platforms": {
+    "zerojudge": {
+      "total": 3659,
+      "source": "https://zerojudge.tw/Problems",
+      "basis": "Official catalog",
+      "updated": "2027-01-01"
+    },
     "project-euler": {
       "total": 1026,
       "source": "https://projecteuler.net/recent",
