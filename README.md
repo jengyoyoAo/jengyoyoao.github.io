@@ -1,4 +1,4 @@
-# Cheng-Yu Cheng — Personal Website
+# Yorath Cheng — Personal Website
 
 My personal website, collecting my projects, learning notes, programming solutions, and experiences.
 

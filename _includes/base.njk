@@ -9,7 +9,7 @@
   <meta property="og:description" content="{{ ogDescription or description or summary or title }}">
   {% if ogUrl %}<meta property="og:url" content="{{ ogUrl }}">{% endif %}
   <meta property="og:type" content="{{ ogType or 'website' }}">
-  <title>{% if fullTitle %}{{ fullTitle }}{% else %}{% if problem_id %}{{ platforms[platform].name }} {{ problem_id }}: {% endif %}{{ title }} — Cheng-Yu Cheng{% endif %}</title>
+  <title>{% if fullTitle %}{{ fullTitle }}{% else %}{% if problem_id %}{{ platforms[platform].name }} {{ problem_id }}: {% endif %}{{ title }} — Yorath Cheng{% endif %}</title>
   <link rel="stylesheet" href="/site.css?v={{ 'site.css' | assetVersion }}">
   <link rel="icon" type="image/jpeg" href="/images/avatar.jpg">
   {% if math or katex %}<link rel="stylesheet" href="/assets/katex/katex.min.css">{% endif %}
@@ -19,11 +19,11 @@
   <a class="skip-link" href="#{{ skipTarget or mainId or 'main-content' }}">Skip to main content</a>
   <div class="page">
     <header class="topbar">
-      <a class="wordmark" href="/index.html"{% if navSection == "home" %} aria-current="page"{% endif %}><span>CY.</span> Cheng-Yu Cheng</a>
+      <a class="wordmark" href="/index.html"{% if navSection == "home" %} aria-current="page"{% endif %}><span>YC.</span> Yorath Cheng</a>
       <nav aria-label="Main navigation"><a href="/about.html"{% if navSection == "about" %} aria-current="page"{% endif %}>About</a><a href="/community.html"{% if navSection == "community" %} aria-current="page"{% endif %}>Community</a><a href="/notes.html"{% if navSection == "journal" %} aria-current="page"{% endif %}>Journal</a><a href="/notes/index.html"{% if navSection == "notes" %} aria-current="page"{% endif %}>Notes</a><a href="/online-judge/index.html"{% if navSection == "online-judge" or platform %} aria-current="page"{% endif %}>Online Judge</a></nav>
     </header>
     <main id="{{ mainId or 'main-content' }}" tabindex="-1"{% if mainClass %} class="{{ mainClass }}"{% endif %}>{{ content | safe }}</main>
-    <footer class="footer" id="contact"><span>Cheng-Yu Cheng · NCKU Mathematics</span><span><a href="mailto:jackyyoyo2@gmail.com">Email</a> · <a href="https://github.com/jengyoyoAo">GitHub</a></span></footer>
+    <footer class="footer" id="contact"><span>Yorath Cheng · NCKU Mathematics</span><span><a href="mailto:jackyyoyo2@gmail.com">Email</a> · <a href="https://github.com/jengyoyoAo">GitHub</a></span></footer>
   </div>
   {% if math %}<script src="/solution-tabs.js" defer></script>{% endif %}
 </body>
