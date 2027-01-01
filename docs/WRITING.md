@@ -2,7 +2,7 @@
 
 ## Keep one Markdown source for each solution article
 
-For example, use `solutions/leetcode/0003-longest-substring-without-repeating-characters.md`:
+For example, use `solutions/leetcode/0003-longest-substring-without-repeating-characters/index.md`:
 
 ```yaml
 ---
@@ -19,9 +19,9 @@ problem_url: https://leetcode.com/problems/longest-substring-without-repeating-c
 permalink: online-judge/leetcode/problem-3.html
 solutions:
   - label: Python
-    path: solutions/leetcode/0003-longest-substring-without-repeating-characters.py
+    path: solutions/leetcode/0003-longest-substring-without-repeating-characters/solution.py
   - label: C
-    path: solutions/leetcode/0003-longest-substring-without-repeating-characters.c
+    path: solutions/leetcode/0003-longest-substring-without-repeating-characters/solution.c
 ---
 ```
 

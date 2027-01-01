@@ -29,6 +29,14 @@ test('every pre-migration public URL still exists and profile and journal pages 
  assert.match(read('journal/senior-year-slow-down.html'),/language-toggle/);
  assert.match(read('index.html'),/Trying new things/);
 });
+test('flat LeetCode download URLs still serve the nested files', () => {
+  const root = path.join('_site', 'solutions', 'leetcode');
+  const problem = '1385-find-the-distance-value-between-two-arrays';
+  for (const [suffix, file] of [['.md', 'index.md'], ['.py', 'solution.py'], ['.c', 'solution.c'], ['-brute-force.py', 'brute-force.py']]) {
+    assert.deepEqual(fs.readFileSync(path.join(root, problem + suffix)), fs.readFileSync(path.join(root, problem, file)));
+  }
+});
+
 test('every code panel exactly matches its standalone source; tabs and rendered LaTeX remain valid',()=>{
  for(const article of articleChecks){
   const d=doc(article.url),codes=[...d.querySelectorAll('.solution-code-panel code')];
@@ -106,14 +114,14 @@ test('a newly scaffolded article updates sorting, count and code from only Markd
   fs.symlinkSync(path.resolve('node_modules'),path.join(temp,'node_modules'),'dir');
   const run=(args)=>execFileSync(process.execPath,args,{cwd:temp,stdio:'pipe'});
   run(['scripts/new-solution.cjs','leetcode','42','Test Automation','--difficulty=hard']);
-  const note=path.join(temp,'solutions/leetcode/0042-test-automation.md');
+  const note=path.join(temp,'solutions/leetcode/0042-test-automation/index.md');
   let content=fs.readFileSync(note,'utf8');
   run(['node_modules/@11ty/eleventy/cmd.cjs']);
   assert.ok(!fs.existsSync(path.join(temp,'_site/online-judge/leetcode/problem-42.html')),'draft must not publish');
-  assert.ok(!fs.existsSync(path.join(temp,'_site/solutions/leetcode/0042-test-automation.md')),'draft Markdown must not publish');
-  assert.ok(!fs.existsSync(path.join(temp,'_site/solutions/leetcode/0042-test-automation.py')),'draft source must not publish');
+  assert.ok(!fs.existsSync(path.join(temp,'_site/solutions/leetcode/0042-test-automation/index.md')),'draft Markdown must not publish');
+  assert.ok(!fs.existsSync(path.join(temp,'_site/solutions/leetcode/0042-test-automation/solution.py')),'draft source must not publish');
   fs.writeFileSync(note,content.replace('draft: true','draft: false'));
-  const source=path.join(temp,'solutions/leetcode/0042-test-automation.py');fs.writeFileSync(source,'print("first version")\n');
+  const source=path.join(temp,'solutions/leetcode/0042-test-automation/solution.py');fs.writeFileSync(source,'print("first version")\n');
   run(['node_modules/@11ty/eleventy/cmd.cjs']);
   let d=parseHTML(fs.readFileSync(path.join(temp,'_site/online-judge/leetcode/index.html'),'utf8')).document;
   assert.deepEqual([...d.querySelectorAll('[data-problem-id]')].map(n=>Number(n.getAttribute('data-problem-id'))),[...leetcodeIds,42].sort((a,b)=>a-b));

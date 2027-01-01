@@ -24,9 +24,9 @@ problem_url: https://leetcode.com/problems/median-of-two-sorted-arrays/
 permalink: online-judge/leetcode/problem-4.html
 solutions:
   - label: Python
-    path: solutions/leetcode/0004-median-of-two-sorted-arrays.py
+    path: solutions/leetcode/0004-median-of-two-sorted-arrays/solution.py
   - label: C
-    path: solutions/leetcode/0004-median-of-two-sorted-arrays.c
+    path: solutions/leetcode/0004-median-of-two-sorted-arrays/solution.c
 ---
 
 ## Key idea

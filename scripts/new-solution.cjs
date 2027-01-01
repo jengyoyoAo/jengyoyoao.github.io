@@ -12,10 +12,20 @@ const languages=(args.languages||'python').split(',');
 if(!languages.length||new Set(languages).size!==languages.length||languages.some(l=>!['python','c'].includes(l)))throw new Error('Languages must be python, c, or python,c');
 const slug=title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'solution';
 const stem=String(id).padStart(4,'0')+'-'+slug;
-const dir=path.join('solutions',platform),md=path.join(dir,stem+'.md');
-const existing=fs.readdirSync(dir).filter(f=>/^\d+.*\.md$/.test(f));
+const root = path.join('solutions', platform);
+const nested = platform === 'leetcode';
+const dir = nested ? path.join(root, stem) : root;
+const md = path.join(dir, nested ? 'index.md' : stem + '.md');
+const existing = fs.readdirSync(root, {withFileTypes: true})
+  .filter(entry => nested ? entry.isDirectory() : entry.name.endsWith('.md'))
+  .map(entry => entry.name)
+  .filter(name => /^\d+/.test(name));
 if(existing.some(f=>Number(f.match(/^\d+/)[0])===id))throw new Error('This problem already exists; no files were changed');
-const sources=languages.map(l=>({label:l==='python'?'Python':'C',path:path.join(dir,stem+(l==='python'?'.py':'.c'))}));
+const sourceStem = nested ? 'solution' : stem;
+const sources = languages.map(language => ({
+  label: language === 'python' ? 'Python' : 'C',
+  path: path.join(dir, sourceStem + (language === 'python' ? '.py' : '.c')),
+}));
 if([md,...sources.map(s=>s.path)].some(f=>fs.existsSync(f)))throw new Error('File already exists; no files were changed');
 const date=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const data={layout:'solution.njk',tags:['solution'],draft:true,platform,problem_id:id,title,date,problem_url:args.url||(platform==='project-euler'?`https://projecteuler.net/problem=${id}`:platform==='leetcode'?`https://leetcode.com/problems/${slug}/`:platform==='cses'?`https://cses.fi/problemset/task/${id}/`:'https://zerojudge.tw/'),summary:'Write a short summary.',topic:'Add a topic',permalink:`online-judge/${platform}/problem-${id}.html`,solutions:sources};

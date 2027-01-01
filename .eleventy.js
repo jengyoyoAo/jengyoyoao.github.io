@@ -1,4 +1,5 @@
 const fs = require('node:fs');
+const path = require('node:path');
 const crypto = require('node:crypto');
 const MarkdownIt = require('markdown-it');
 const hljs = require('highlight.js');
@@ -24,7 +25,19 @@ module.exports = function (config) {
   config.addPassthroughCopy({'node_modules/katex/dist/katex.min.css': 'assets/katex/katex.min.css', 'node_modules/katex/dist/fonts': 'assets/katex/fonts'});
   config.addPassthroughCopy({'node_modules/highlight.js/styles/github-dark.css': 'assets/code.css'});
   // Preserve direct links to downloadable source files and Markdown notes.
-  for (const file of publishedFiles()) config.addPassthroughCopy(file);
+  const downloads = publishedFiles();
+  for (const file of downloads) config.addPassthroughCopy(file);
+  // Keep flat download URLs for published LeetCode notes and implementations.
+  config.on('eleventy.after', ({dir}) => {
+    for (const file of downloads) {
+      const match = /^solutions\/leetcode\/(\d+-[^/]+)\/([^/]+)\.(md|py|c)$/.exec(file);
+      if (!match) continue;
+      const [, problem, name, extension] = match;
+      const suffix = name === 'index' || name === 'solution' ? '' : '-' + name;
+      const legacy = path.join(dir.output, 'solutions/leetcode', problem + suffix + '.' + extension);
+      fs.copyFileSync(file, legacy);
+    }
+  });
   config.addWatchTarget('solutions/**/*.{py,c}');
   config.addWatchTarget('online-judge/progress-data.json');
   config.addWatchTarget('site.css');
