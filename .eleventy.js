@@ -29,6 +29,10 @@ module.exports = function (config) {
   const downloads = publishedFiles();
   let publishedSolutions;
   for (const file of downloads) config.addPassthroughCopy(file);
+  for (const note of downloads.filter(file => file.startsWith('solutions/project-euler/') && file.endsWith('/index.md'))) {
+    const input = path.join(path.dirname(note), 'input.txt');
+    if (fs.existsSync(input)) config.addPassthroughCopy(input);
+  }
   // Keep flat download URLs for platforms with per-problem folders.
   config.on('eleventy.after', ({dir}) => {
     if (publishedSolutions) updateIndexes(publishedSolutions, dir.output);
@@ -80,6 +84,28 @@ module.exports = function (config) {
     const { document } = parseHTML(html);
     const body = document.querySelector('.solution-content');
     if (!body) return html;
+    for (const code of body.querySelectorAll('pre > code.language-sh')) {
+      if (!/^(python3 solution\.py |cc .* solution\.c )/.test(code.textContent)) continue;
+      const terminal = document.createElement('div');
+      terminal.className = 'terminal';
+      const language = code.textContent.startsWith('python3 ') ? 'Python' : 'C';
+      terminal.innerHTML = `<div class="terminal-header">
+        <span>Terminal · ${language}</span>
+        <button type="button" class="code-copy" data-copy-code aria-label="Copy ${language} commands">Copy</button>
+        <span class="sr-only" data-copy-status aria-live="polite"></span>
+      </div><pre><code></code></pre>`;
+      const commands = terminal.querySelector('code');
+      for (const line of code.textContent.trimEnd().split('\n')) {
+        const row = document.createElement('span');
+        row.className = 'terminal-line';
+        const [program, ...args] = line.split(' ');
+        const executable = document.createElement('strong');
+        executable.textContent = program;
+        row.append(executable, ' ' + args.join(' '));
+        commands.append(row, '\n');
+      }
+      code.parentElement.replaceWith(terminal);
+    }
     const nodes = [...body.childNodes];
     let section, n = 0;
     for (const node of nodes) {

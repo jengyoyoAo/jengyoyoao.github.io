@@ -1,4 +1,4 @@
-document.querySelectorAll('[data-code-switcher]').forEach((switcher) => {
+document.querySelectorAll('[data-code-switcher], .terminal').forEach((switcher) => {
   const tabs = [...switcher.querySelectorAll('[role="tab"]')];
   const copyButton = switcher.querySelector('[data-copy-code]');
   const copyStatus = switcher.querySelector('[data-copy-status]');
@@ -33,7 +33,8 @@ document.querySelectorAll('[data-code-switcher]').forEach((switcher) => {
 
   copyButton?.addEventListener('click', async () => {
     const selectedTab = tabs.find((tab) => tab.getAttribute('aria-selected') === 'true');
-    const panel = document.getElementById(selectedTab.getAttribute('aria-controls'));
+    const panel = selectedTab ? document.getElementById(selectedTab.getAttribute('aria-controls')) : switcher;
+    const subject = selectedTab ? selectedTab.textContent + ' code' : 'Commands';
     const code = panel.querySelector('code');
     const text = `${code.textContent.replace(/\n+$/, '')}\n`;
 
@@ -43,11 +44,11 @@ document.querySelectorAll('[data-code-switcher]').forEach((switcher) => {
       } else {
         copyWithFallback(text);
       }
-      announceCopy('Copied!', `${selectedTab.textContent} code copied to clipboard.`);
+      announceCopy('Copied!', `${subject} copied to clipboard.`);
     } catch {
       try {
         copyWithFallback(text);
-        announceCopy('Copied!', `${selectedTab.textContent} code copied to clipboard.`);
+        announceCopy('Copied!', `${subject} copied to clipboard.`);
       } catch {
         announceCopy('Copy failed', 'Could not copy. Select the code and copy it manually.');
       }
