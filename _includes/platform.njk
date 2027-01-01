@@ -12,7 +12,7 @@ layout: base.njk
     <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="oj-progress-track" cx="60" cy="60" r="50"/><circle class="oj-progress-fill" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="{{ articles.length | percentage(catalog.total) }} 100"/></svg>
     <div class="oj-progress-center"><strong>{{ articles.length }}</strong><span>/ {{ catalog.total | number }}</span></div>
   </div>
-  <div><div class="eyebrow-small">Practice progress</div><h2 id="progress-title">{{ articles.length }} / {{ catalog.total | number }} problems</h2><p class="oj-progress-legend"><span>Published solutions · {{ articles.length }}</span><span>Remaining · {{ (catalog.total - articles.length) | number }}</span></p><p class="oj-progress-note">Counts solutions posted on this website. <a href="{{ catalog.source }}" target="_blank" rel="noopener noreferrer">Catalog total</a> · {{ catalog.basis }} · {{ progress.updated | dateLabel }}</p></div>
+  <div><div class="eyebrow-small">Practice progress</div><h2 id="progress-title">{{ articles.length }} / {{ catalog.total | number }} problems</h2><p class="oj-progress-legend"><span>Published solutions · {{ articles.length }}</span><span>Remaining · {{ (catalog.total - articles.length) | number }}</span></p><p class="oj-progress-note">Counts solutions posted on this website. <a href="{{ catalog.source }}" target="_blank" rel="noopener noreferrer">Catalog total</a> · {{ catalog.basis }} · {{ catalog.updated | dateLabel }}</p></div>
 </section>
 {% endif %}
 <section class="oj-section oj-solution-list" aria-labelledby="solutions-title"><h2 id="solutions-title">Solution notes</h2>

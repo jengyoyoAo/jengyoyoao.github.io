@@ -3,7 +3,14 @@ on:
   push:
     branches: [master]
   pull_request:
+  schedule:
+    - cron: '17 0 * * 1' # Monday 08:17 in Taipei
   workflow_dispatch:
+    inputs:
+      refresh_catalogs:
+        description: Refresh problem totals before publishing
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -21,7 +28,16 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      - name: Refresh problem totals
+        if: github.event_name == 'schedule' || (github.ref == 'refs/heads/master' && inputs.refresh_catalogs)
+        run: node scripts/update-catalogs.cjs
       - run: npm test
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'schedule' || (github.ref == 'refs/heads/master' && inputs.refresh_catalogs)
+        with:
+          name: catalog-totals
+          path: online-judge/progress-data.json
+          retention-days: 1
       - id: indexes
         run: |
           if ! git diff --quiet -- solutions/leetcode/README.md solutions/project-euler/README.md; then
@@ -30,6 +46,25 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+  save-catalogs:
+    needs: build
+    if: github.event_name == 'schedule' || (github.ref == 'refs/heads/master' && inputs.refresh_catalogs)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog-totals
+          path: online-judge
+      - name: Save tested totals for future builds
+        run: |
+          git diff --quiet -- online-judge/progress-data.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh online judge catalog totals" -- online-judge/progress-data.json
+          git push origin HEAD:master
   update-indexes:
     needs: build
     if: github.event_name == 'push' && github.ref == 'refs/heads/master' && needs.build.outputs.indexes_changed == 'true'
